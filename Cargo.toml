@@ -3,6 +3,7 @@ name = "spinyarn"
 version = "1.0.0"
 edition = "2021"
 description = "Minecraft 日志反混淆服务（Axum Web API）"
+license-file = "LICENSE"
 
 [workspace]
 members = ["crates/core", "crates/capi"]

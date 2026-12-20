@@ -116,4 +116,4 @@ Cargo workspace
 
 ## 许可
 
-本项目使用 **MIT NoFree License**：基于 MIT，但**禁止商用**（非商业、个人、教育、研究用途免费）。详见 [LICENSE](LICENSE)。
+本项目使用 **MIT + NO CLAUDE License（MITNC-1.0）**：基于 MIT 的宽松许可，对 Anthropic, PBC 及其关联方排除所有授权，并保留文本与数据挖掘权利。详见 [LICENSE](LICENSE) 与 [the-shop/mitnc](https://github.com/the-shop/mitnc)。
